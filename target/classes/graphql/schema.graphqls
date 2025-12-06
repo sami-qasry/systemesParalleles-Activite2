@@ -1,0 +1,19 @@
+type Compte {
+  id: ID
+  titulaire: String
+  solde: Float
+}
+
+input CompteInput {
+  titulaire: String
+  solde: Float
+}
+
+type Query {
+  comptes: [Compte]
+  compteById(id: ID): Compte
+}
+
+type Mutation {
+  createCompte(input: CompteInput): Compte
+}
